@@ -10,11 +10,11 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://dantasvvs.github.io/">
 <meta property="og:title" content="Gustavo Gomes Dantas | Desenvolvedor júnior e suporte de TI">
-<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Projetos web e de terminal, com destaque para o Tecnário e a Revz.">
-<meta property="og:image" content="https://dantasvvs.github.io/img/tecnario-home.webp">
+<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Projetos web e de terminal, com destaque para a Revz e o Tecnário.">
+<meta property="og:image" content="https://dantasvvs.github.io/img/revz-home.webp">
 <meta property="og:image:width" content="1440">
 <meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="Página inicial do Tecnário com o mascote Lumi">
+<meta property="og:image:alt" content="Página inicial da Revz: duas esferas 3D ligadas por um raio de energia">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23E8AE2E'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='28' fill='%23252521'%3EGD%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,6 +97,37 @@ article + article{margin-top:clamp(96px,12vw,152px)}
 .stack li{font-size:.88rem;padding:4px 10px;background:var(--laje);border-radius:3px;color:var(--cal)}
 .links{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}
 h4{font-size:.95rem;font-weight:650;color:var(--po);margin-bottom:12px}
+
+/* Revz: faixa própria com as cores da marca */
+.revz{--void:#08080d;--volt:#c6ff33;--plasma:#ff2f6d;--ice:#5ce1ff;--line:#26263a;--muted:#9894b8;
+  position:relative;margin:0 0 clamp(96px,12vw,152px);padding:clamp(48px,7vw,88px) 0;background:
+  radial-gradient(60% 55% at 12% 0%,rgb(198 255 51 / .10),transparent 70%),
+  radial-gradient(55% 50% at 100% 100%,rgb(255 47 109 / .12),transparent 70%),var(--void);
+  border-block:1px solid var(--line);color:#f4f2ff}
+.revz .destaque-shot{border-color:var(--line);box-shadow:0 30px 80px -30px rgb(198 255 51 / .25),0 0 0 1px rgb(198 255 51 / .12)}
+.revz .muted,.revz .funcoes span{color:var(--muted)}
+.revz .funcoes,.revz .funcoes li{border-color:var(--line)}
+.revz .funcoes b{color:#f4f2ff}
+.revz .stack li{background:#181824}
+.revz .lado figure{border-color:var(--line)}
+.revz .lado figcaption{background:#101018;color:var(--muted)}
+.revz a{text-decoration-color:var(--volt)}
+.revz a:hover{color:var(--volt)}
+.revz :focus-visible{outline-color:var(--volt)}
+.revz h4{color:var(--muted)}
+.revz-selo{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;padding:6px 12px;border-radius:999px;background:rgb(198 255 51 / .1);color:var(--volt);font-size:.9rem;font-weight:650}
+.revz-selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 12px var(--volt)}
+.revz .destaque-titulo h3{font-size:clamp(2.6rem,6vw,4.4rem);background:linear-gradient(90deg,var(--volt),#f4f2ff 55%,var(--plasma));-webkit-background-clip:text;background-clip:text;color:transparent}
+.revz-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.revz-cta .btn{border-color:var(--line);color:#f4f2ff}
+.revz-cta .btn:hover{border-color:#f4f2ff}
+.revz-cta .btn.primary{background:var(--volt);border-color:var(--volt);color:var(--void)}
+.revz-cta .btn.primary:hover{background:#f4f2ff;border-color:#f4f2ff;color:var(--void)}
+.revz-numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:clamp(32px,5vw,48px);background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.revz-numeros div{background:#101018;padding:18px 20px}
+.revz-numeros b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:850;font-variation-settings:"wdth" 125;color:var(--volt)}
+.revz-numeros span{color:var(--muted);font-size:.92rem}
+@media (max-width:640px){.revz-numeros{grid-template-columns:1fr}}
 
 /* other projects: ruled list */
 .outros{padding-top:clamp(72px,9vw,112px)}
@@ -189,9 +220,10 @@ footer ul{display:flex;gap:24px;list-style:none}
     <div>
       <h1><span>Gustavo</span> <span>Gomes</span> <span>Dantas</span></h1>
       <p class="role">Desenvolvedor júnior · Suporte de TI</p>
-      <p class="intro">Estudante de Engenharia de Software na Uniceplac, em Brasília. Já trabalhei com suporte, testes de hardware e organização de sistemas internos. Hoje construo aplicações web com TypeScript, React e Next.js, além de ferramentas de terminal em Python. Procuro minha primeira vaga efetiva em TI.</p>
+      <p class="intro">Estudante de Engenharia de Software na Uniceplac, em Brasília. Já trabalhei com suporte, testes de hardware e organização de sistemas internos. Hoje construo aplicações web com TypeScript, React e Next.js, além de ferramentas de terminal em Python. Meu projeto principal é a Revz, uma plataforma competitiva para jogar com os amigos. Procuro minha primeira vaga efetiva em TI.</p>
       <div class="actions">
-        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn primary" href="#revz">Conhecer a Revz</a>
+        <a class="btn" href="#projetos">Ver projetos</a>
         <a class="btn" href="https://www.linkedin.com/in/gustavogomesdantas" rel="me">LinkedIn</a>
         <a class="btn" href="https://github.com/dantasvvs" rel="me">GitHub</a>
       </div>
@@ -205,6 +237,60 @@ footer ul{display:flex;gap:24px;list-style:none}
   <section id="projetos" aria-labelledby="projetos-titulo">
     <div class="wrap">
       <h2 id="projetos-titulo">Projetos</h2>
+    </div>
+    <article class="revz" id="revz" aria-labelledby="revz-titulo">
+      <div class="wrap">
+        <p class="revz-selo">Projeto principal · no ar</p>
+        <div class="destaque-shot">
+          <img src="img/revz-home.webp" width="1440" height="900" alt="Página inicial da Revz: duas esferas 3D, uma verde e uma vermelha, ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”">
+        </div>
+        <div class="revz-numeros">
+          <div><b>9 jogos</b><span>no catálogo, de CS2 a Minecraft</span></div>
+          <div><b>7 faixas</b><span>de rating, de Ferro a Lendário</span></div>
+          <div><b>65 testes</b><span>automatizados nas regras do jogo</span></div>
+        </div>
+        <div class="destaque-grid">
+          <div>
+            <div class="destaque-titulo">
+              <h3 id="revz-titulo">Revz</h3>
+              <span class="muted">Plataforma competitiva para jogar com os amigos</span>
+            </div>
+            <p class="lead">Um lugar para criar a liga da turma, desafiar amigos para partidas x1 e deixar o placar e o ranking decidirem quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à cena 3D do lobby. Está em acesso antecipado.</p>
+            <div class="revz-cta">
+              <a class="btn primary" href="https://revz-ten.vercel.app">Abrir a Revz</a>
+              <a class="btn" href="https://revz-ten.vercel.app/ranking">Ver o ranking</a>
+            </div>
+            <ul class="funcoes">
+              <li><b>Comunidades</b><span>Grupos com convite e competições internas.</span></li>
+              <li><b>Revz IA</b><span>Organizador próprio que escolhe o formato, monta as chaves e explica cada decisão.</span></li>
+              <li><b>Desafios x1</b><span>Placar confirmado pelos dois jogadores antes de valer.</span></li>
+              <li><b>Ranking</b><span>Rating por jogo, no estilo Elo, com temporadas mensais e recompensas.</span></li>
+              <li><b>Missões e loja</b><span>Fichas ganhas jogando, trocadas por emblemas, molduras e banners.</span></li>
+              <li><b>Lobby 3D</b><span>Núcleo do jogador em Three.js que muda de cor com a próxima jogada e a faixa de rating.</span></li>
+              <li><b>Jogos com um toque</b><span>O jogador escolhe seus jogos pelas capas e tudo salva sozinho, sem formulário.</span></li>
+              <li><b>Notificações</b><span>Avisos em tempo real de desafios, partidas e temporadas.</span></li>
+              <li><b>App para Windows</b><span>Em desenvolvimento com Tauri 2 e Rust, com ícone na bandeja do sistema.</span></li>
+            </ul>
+          </div>
+          <div class="lado">
+            <figure>
+              <img src="img/revz-cadastro.webp" width="1440" height="900" loading="lazy" alt="Tela de cadastro da Revz: à esquerda, o lema “Compete. Evolui. Domina.” com as esferas 3D; à direita, o formulário com usuário, e-mail, senha e aceite dos termos.">
+              <figcaption>Cadastro com verificação de e-mail obrigatória.</figcaption>
+            </figure>
+            <div>
+              <h4>Construído com</h4>
+              <ul class="stack">
+                <li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>Supabase: Auth, Postgres com RLS, Realtime, pg_cron</li><li>Three.js</li><li>GSAP</li><li>Lenis</li><li>Vitest</li><li>Vercel</li><li>Tauri 2 / Rust</li>
+              </ul>
+            </div>
+            <div class="links">
+              <span class="muted">Código em repositório privado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <div class="wrap">
 
       <article aria-labelledby="tecnario-titulo">
         <div class="destaque-shot">
@@ -241,46 +327,6 @@ footer ul{display:flex;gap:24px;list-style:none}
               <a href="https://tecnario.vercel.app">Abrir o Tecnário</a>
               <a href="https://tecnario.vercel.app/conheca">Ver a apresentação 3D</a>
               <a href="https://github.com/dantasvvs/tecnario">Código no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article aria-labelledby="revz-titulo">
-        <div class="destaque-shot">
-          <img src="img/revz-home.webp" width="1440" height="900" loading="lazy" alt="Página inicial da Revz: duas esferas 3D, uma verde e uma vermelha, ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”">
-        </div>
-        <div class="destaque-grid">
-          <div>
-            <div class="destaque-titulo">
-              <h3 id="revz-titulo">Revz</h3>
-              <span class="muted">Plataforma competitiva para jogar com os amigos</span>
-            </div>
-            <p class="lead">Um lugar para criar a liga da turma, desafiar amigos para partidas x1 e deixar o placar e o ranking decidirem quem é melhor em cada jogo. Está em acesso antecipado.</p>
-            <ul class="funcoes">
-              <li><b>Comunidades</b><span>Grupos com convite e competições internas.</span></li>
-              <li><b>Revz IA</b><span>Organizador próprio que escolhe o formato, monta as chaves e explica cada decisão.</span></li>
-              <li><b>Desafios x1</b><span>Placar confirmado pelos dois jogadores antes de valer.</span></li>
-              <li><b>Ranking</b><span>Rating por jogo, no estilo Elo, com temporadas mensais e recompensas.</span></li>
-              <li><b>Missões e loja</b><span>Fichas ganhas jogando, trocadas por emblemas, molduras e banners.</span></li>
-              <li><b>Notificações</b><span>Avisos em tempo real de desafios, partidas e temporadas.</span></li>
-            </ul>
-          </div>
-          <div class="lado">
-            <figure>
-              <img src="img/revz-cadastro.webp" width="1440" height="900" loading="lazy" alt="Tela de cadastro da Revz: à esquerda, o lema “Compete. Evolui. Domina.” com as esferas 3D; à direita, o formulário com usuário, e-mail, senha e aceite dos termos.">
-              <figcaption>Cadastro com verificação de e-mail obrigatória.</figcaption>
-            </figure>
-            <div>
-              <h4>Construído com</h4>
-              <ul class="stack">
-                <li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>Supabase: Auth, Postgres com RLS, Realtime, pg_cron</li><li>Three.js</li><li>GSAP</li><li>Lenis</li><li>Vitest</li><li>Vercel</li>
-              </ul>
-            </div>
-            <div class="links">
-              <a href="https://revz-ten.vercel.app">Abrir a Revz</a>
-              <a href="https://revz-ten.vercel.app/ranking">Ver o ranking</a>
-              <span class="muted">Código em repositório privado</span>
             </div>
           </div>
         </div>

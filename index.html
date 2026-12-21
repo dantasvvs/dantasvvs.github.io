@@ -10,7 +10,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://dantasvvs.github.io/">
 <meta property="og:title" content="Gustavo Gomes Dantas | Desenvolvedor júnior e suporte de TI">
-<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Projetos web e de terminal, com destaque para o Tecnário.">
+<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Projetos web e de terminal, com destaque para o Tecnário e a Revz.">
 <meta property="og:image" content="https://dantasvvs.github.io/img/tecnario-home.webp">
 <meta property="og:image:width" content="1440">
 <meta property="og:image:height" content="900">
@@ -80,6 +80,8 @@ section{padding:clamp(72px,10vw,128px) 0 0}
 
 /* featured */
 .destaque-shot{border:1px solid var(--junta);border-radius:6px;overflow:hidden;background:#111}
+article + article{margin-top:clamp(96px,12vw,152px)}
+.links .muted{font-weight:400}
 .destaque-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);margin-top:clamp(32px,5vw,56px)}
 .destaque-titulo{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:16px}
 .destaque-titulo h3{font-size:clamp(2rem,4vw,3rem);font-weight:850;font-variation-settings:"wdth" 125}
@@ -239,6 +241,46 @@ footer ul{display:flex;gap:24px;list-style:none}
               <a href="https://tecnario.vercel.app">Abrir o Tecnário</a>
               <a href="https://tecnario.vercel.app/conheca">Ver a apresentação 3D</a>
               <a href="https://github.com/dantasvvs/tecnario">Código no GitHub</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article aria-labelledby="revz-titulo">
+        <div class="destaque-shot">
+          <img src="img/revz-home.webp" width="1440" height="900" loading="lazy" alt="Página inicial da Revz: duas esferas 3D, uma verde e uma vermelha, ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”">
+        </div>
+        <div class="destaque-grid">
+          <div>
+            <div class="destaque-titulo">
+              <h3 id="revz-titulo">Revz</h3>
+              <span class="muted">Plataforma competitiva para jogar com os amigos</span>
+            </div>
+            <p class="lead">Um lugar para criar a liga da turma, desafiar amigos para partidas x1 e deixar o placar e o ranking decidirem quem é melhor em cada jogo. Está em acesso antecipado.</p>
+            <ul class="funcoes">
+              <li><b>Comunidades</b><span>Grupos com convite e competições internas.</span></li>
+              <li><b>Revz IA</b><span>Organizador próprio que escolhe o formato, monta as chaves e explica cada decisão.</span></li>
+              <li><b>Desafios x1</b><span>Placar confirmado pelos dois jogadores antes de valer.</span></li>
+              <li><b>Ranking</b><span>Rating por jogo, no estilo Elo, com temporadas mensais e recompensas.</span></li>
+              <li><b>Missões e loja</b><span>Fichas ganhas jogando, trocadas por emblemas, molduras e banners.</span></li>
+              <li><b>Notificações</b><span>Avisos em tempo real de desafios, partidas e temporadas.</span></li>
+            </ul>
+          </div>
+          <div class="lado">
+            <figure>
+              <img src="img/revz-cadastro.webp" width="1440" height="900" loading="lazy" alt="Tela de cadastro da Revz: à esquerda, o lema “Compete. Evolui. Domina.” com as esferas 3D; à direita, o formulário com usuário, e-mail, senha e aceite dos termos.">
+              <figcaption>Cadastro com verificação de e-mail obrigatória.</figcaption>
+            </figure>
+            <div>
+              <h4>Construído com</h4>
+              <ul class="stack">
+                <li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>Supabase: Auth, Postgres com RLS, Realtime, pg_cron</li><li>Three.js</li><li>GSAP</li><li>Lenis</li><li>Vitest</li><li>Vercel</li>
+              </ul>
+            </div>
+            <div class="links">
+              <a href="https://revz-ten.vercel.app">Abrir a Revz</a>
+              <a href="https://revz-ten.vercel.app/ranking">Ver o ranking</a>
+              <span class="muted">Código em repositório privado</span>
             </div>
           </div>
         </div>

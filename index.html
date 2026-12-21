@@ -100,7 +100,13 @@ h4{font-size:.95rem;font-weight:650;color:var(--po);margin-bottom:12px}
 .outros{padding-top:clamp(72px,9vw,112px)}
 .outros h2{font-size:clamp(1.5rem,2.6vw,1.9rem)}
 .lista{list-style:none;border-top:2px solid var(--cal)}
-.proj{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) minmax(0,14rem);gap:12px clamp(20px,4vw,48px);padding:28px 0;border-bottom:1px solid var(--junta);align-items:start}
+.proj{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr) auto;gap:12px clamp(20px,4vw,48px);padding:28px 0;border-bottom:1px solid var(--junta);align-items:start}
+.proj .thumb{display:block;border:1px solid var(--junta);border-radius:3px;overflow:hidden;aspect-ratio:16/10;background:#1e1e1b}
+.proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
+.proj .thumb:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.proj .thumb img{transition:none}}
+.proj h3 + .estado{margin-bottom:6px}
+.proj h3{margin-bottom:6px}
 .proj h3{font-variation-settings:"wdth" 112}
 .proj .estado{display:inline-block;margin-top:8px;font-size:.82rem;color:var(--ipe);font-weight:600}
 .proj p{color:var(--po)}
@@ -140,9 +146,8 @@ footer ul{display:flex;gap:24px;list-style:none}
   .painel-legenda{text-align:left}
   .painel .y{display:none}
   .destaque-grid,.trio{grid-template-columns:1fr}
-  .proj{grid-template-columns:minmax(0,1fr) auto}
-  .proj > div:nth-child(2){grid-column:1 / -1;grid-row:2}
-  .proj .links{grid-row:1;grid-column:2}
+  .proj{grid-template-columns:minmax(0,1fr)}
+  .proj .links{justify-self:start;text-align:left;flex-direction:row;gap:16px}
 }
 @media (max-width:640px){
   .top nav{display:none}
@@ -190,7 +195,7 @@ footer ul{display:flex;gap:24px;list-style:none}
       </div>
     </div>
     <div aria-hidden="true">
-      <div class="painel" id="painel"></div>
+      <div class="painel" id="painel"><svg class="t" viewBox="0 0 100 100" style="animation-delay:0ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:45ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:90ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:135ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#e8ae2e"></path><rect y="50" width="50" height="50" fill="#e8ae2e"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:180ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:225ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:270ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:315ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#e8ae2e"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:360ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#e8ae2e"></path><circle cx="72" cy="72" r="14" fill="#e8ae2e"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:405ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:450ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:495ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:540ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:585ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#ede9df"></path><circle cx="72" cy="72" r="14" fill="#ede9df"></circle></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:630ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#e8ae2e"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#2e2e29"></path><rect y="50" width="50" height="50" fill="#2e2e29"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:675ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:720ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:765ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:810ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:855ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg></div>
       <p class="painel-legenda">Padrão inspirado nos azulejos de Athos Bulcão, em Brasília.</p>
     </div>
   </div>
@@ -243,40 +248,45 @@ footer ul{display:flex;gap:24px;list-style:none}
         <h2 id="outros-titulo">Outros projetos</h2>
         <ul class="lista">
           <li class="proj">
-            <div><h3>colai</h3><span class="estado">Em desenvolvimento</span></div>
+            <a class="thumb" href="https://cola-ai-da03c.web.app/" tabindex="-1" aria-hidden="true"><img src="img/colai.webp" width="960" height="600" loading="lazy" alt=""></a>
             <div>
+              <h3>colai</h3><span class="estado">Em desenvolvimento</span>
               <p>Álbum de figurinhas online da turma, com login pelo Google.</p>
               <ul class="stack"><li>React</li><li>Vite</li><li>TypeScript</li><li>Firebase Auth</li><li>Firestore</li></ul>
             </div>
             <div class="links"><a href="https://cola-ai-da03c.web.app/">Ver online</a><a href="https://github.com/dantasvvs/colai">Código</a></div>
           </li>
           <li class="proj">
-            <div><h3>gerenciador-de-tarefas</h3></div>
+            <a class="thumb" href="https://github.com/dantasvvs/gerenciador-de-tarefas" tabindex="-1" aria-hidden="true"><img src="img/gerenciador.webp" width="960" height="600" loading="lazy" alt=""></a>
             <div>
+              <h3>gerenciador-de-tarefas</h3>
               <p>Gerenciador de tarefas com cadastro e login: API em Node.js com Prisma e autenticação JWT, e frontend em React.</p>
               <ul class="stack"><li>Node.js</li><li>Prisma</li><li>JWT</li><li>React</li></ul>
             </div>
             <div class="links"><a href="https://github.com/dantasvvs/gerenciador-de-tarefas">Código</a></div>
           </li>
           <li class="proj">
-            <div><h3>RadarPop</h3></div>
+            <a class="thumb" href="https://github.com/dantasvvs/RadarPop" tabindex="-1" aria-hidden="true"><img src="img/radarpop.webp" width="960" height="600" loading="lazy" alt=""></a>
             <div>
+              <h3>RadarPop</h3>
               <p>Recomendações de filmes, animes, séries e jogos, com notas e comentários dos usuários.</p>
               <ul class="stack"><li>Node.js</li><li>Express</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
             </div>
             <div class="links"><a href="https://github.com/dantasvvs/RadarPop">Código</a></div>
           </li>
           <li class="proj">
-            <div><h3>orbit-sage</h3></div>
+            <a class="thumb" href="https://github.com/dantasvvs/orbit-sage" tabindex="-1" aria-hidden="true"><img src="img/orbit-sage.webp" width="960" height="600" loading="lazy" alt=""></a>
             <div>
+              <h3>orbit-sage</h3>
               <p>Planejador de observação do céu no terminal: cruza a previsão do tempo da Open-Meteo com a fase da lua e gera relatórios das melhores noites.</p>
               <ul class="stack"><li>Python</li><li>API</li><li>CLI</li></ul>
             </div>
             <div class="links"><a href="https://github.com/dantasvvs/orbit-sage">Código</a></div>
           </li>
           <li class="proj">
-            <div><h3>expense-analyst</h3></div>
+            <a class="thumb" href="https://github.com/dantasvvs/expense-analyst" tabindex="-1" aria-hidden="true"><img src="img/expense-analyst.webp" width="960" height="600" loading="lazy" alt=""></a>
             <div>
+              <h3>expense-analyst</h3>
               <p>Controle de limite de gastos no terminal.</p>
               <ul class="stack"><li>Python</li><li>SQLite</li><li>CLI</li></ul>
             </div>
@@ -352,24 +362,5 @@ footer ul{display:flex;gap:24px;list-style:none}
   </div>
 </footer>
 
-<script>
-// Monta o painel de azulejos: dois desenhos girados em posições fixas.
-(function(){
-  var p=document.getElementById('painel'); if(!p) return;
-  var C={a:'#3f6fc6',b:'#ede9df',c:'#e8ae2e',d:'#2e2e29'};
-  var A=function(f,k){return '<rect width="100" height="100" fill="'+f+'"/><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="'+k+'"/><circle cx="72" cy="72" r="14" fill="'+k+'"/>'};
-  var B=function(f,k){return '<rect width="100" height="100" fill="'+f+'"/><path d="M0 50A50 50 0 0 1 100 50Z" fill="'+k+'"/><rect y="50" width="50" height="50" fill="'+k+'"/>'};
-  var plan=[[A,'d','a',0],[B,'a','b',90],[A,'b','a',180],[B,'d','c',0],
-            [B,'b','a',270],[A,'a','d',90],[B,'d','a',180],[A,'c','d',270],
-            [A,'d','c',180],[B,'a','b',0],[A,'b','a',270],[B,'d','a',90],
-            [B,'d','a',90],[A,'a','b',0],[B,'c','d',270],[A,'d','a',90],
-            [A,'b','a',90],[B,'d','b',180],[A,'a','d',0],[B,'b','a',0]];
-  var h='';
-  plan.forEach(function(t,i){
-    h+='<svg class="t'+(i>=12?' x':'')+(i>=16?' y':'')+'" viewBox="0 0 100 100" style="animation-delay:'+(i*45)+'ms"><g transform="rotate('+t[3]+' 50 50)">'+t[0](C[t[1]],C[t[2]])+'</g></svg>';
-  });
-  p.innerHTML=h;
-})();
-</script>
 </body>
 </html>

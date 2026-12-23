@@ -4,452 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gustavo Gomes Dantas | Desenvolvedor júnior e suporte de TI</title>
-<meta name="description" content="Gustavo Gomes Dantas, estudante de Engenharia de Software em Brasília. Desenvolvedor júnior e suporte de TI. Projetos em TypeScript, React, Next.js, Node.js e Python.">
-<meta name="theme-color" content="#252521">
+<meta name="description" content="Gustavo Gomes Dantas, estudante de Engenharia de Software em Brasília. Desenvolvedor júnior e suporte de TI. Veja o Parallax, um RPG 3D multiplayer para navegador, o Rivau, o Tecnário e outros projetos.">
+<meta name="theme-color" content="#1d45c0">
+<link rel="canonical" href="https://dantasvvs.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://dantasvvs.github.io/">
 <meta property="og:title" content="Gustavo Gomes Dantas | Desenvolvedor júnior e suporte de TI">
-<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Projetos web e de terminal, com destaque para o Rivau e o Tecnário.">
-<meta property="og:image" content="https://dantasvvs.github.io/img/rivau-home.webp">
-<meta property="og:image:width" content="1440">
-<meta property="og:image:height" content="900">
-<meta property="og:image:alt" content="Página inicial do Rivau: duas esferas 3D ligadas por um raio de energia">
+<meta property="og:description" content="Estudante de Engenharia de Software em Brasília. Jogos, aplicações web e ferramentas de terminal.">
+<meta property="og:image" content="https://dantasvvs.github.io/img/capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gustavo Gomes Dantas ao lado de um painel de azulejos azuis, brancos e amarelos com a sua foto">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23E8AE2E'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='800' font-size='28' fill='%23252521'%3EGD%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d45c0'/%3E%3Cpath d='M0 0h64A64 64 0 0 1 0 64z' fill='%23fff'/%3E%3Ccircle cx='64' cy='64' r='22' fill='%23ffc021'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
-<style>
-:root{
-  --concreto:#252521;
-  --laje:#2e2e29;
-  --junta:#45443d;
-  --cal:#ede9df;
-  --po:#b0ab9c;
-  --ipe:#e8ae2e;
-  --azulejo:#3f6fc6;
-  --wrap:1180px;
-  --gutter:clamp(20px,5vw,56px);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--concreto);color:var(--cal);font-family:"Archivo",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;font-variation-settings:"wdth" 100;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
-a{color:var(--cal);text-decoration-color:var(--ipe);text-decoration-thickness:2px;text-underline-offset:4px}
-a:hover{color:var(--ipe)}
-:focus-visible{outline:3px solid var(--ipe);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-9999px;top:12px;background:var(--ipe);color:var(--concreto);padding:8px 14px;font-weight:700;z-index:10}
-.skip:focus{left:12px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
-
-/* type */
-h1,h2,h3{font-variation-settings:"wdth" 125;line-height:1.02;letter-spacing:-.01em}
-h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;margin-bottom:clamp(28px,4vw,44px)}
-h3{font-size:1.3rem;font-weight:700;line-height:1.2}
-.muted{color:var(--po)}
-p{max-width:64ch}
-
-section{padding:clamp(72px,10vw,128px) 0 0}
-
-/* header */
-.top{display:flex;justify-content:space-between;align-items:center;padding-top:24px;padding-bottom:24px;gap:16px}
-.mark{font-weight:800;font-variation-settings:"wdth" 125;text-decoration:none;font-size:1.05rem}
-.top nav ul{display:flex;gap:clamp(14px,2.4vw,28px);list-style:none;font-size:.95rem}
-.top nav a{text-decoration:none;color:var(--po)}
-.top nav a:hover{color:var(--cal)}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:end;padding-top:clamp(40px,8vw,96px)}
-.hero h1{font-size:clamp(2.9rem,8.4vw,7.2rem);font-weight:850;line-height:.92;letter-spacing:-.025em}
-.hero h1 span{display:block}
-.role{margin-top:28px;font-size:clamp(1.1rem,1.8vw,1.35rem);font-weight:600;color:var(--ipe)}
-.intro{margin-top:18px;color:var(--po);font-size:1.125rem;max-width:56ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--junta);border-radius:4px;text-decoration:none;font-weight:650;transition:border-color .15s,background-color .15s,color .15s}
-.btn:hover{border-color:var(--cal);color:var(--cal)}
-.btn.primary{background:var(--ipe);border-color:var(--ipe);color:var(--concreto)}
-.btn.primary:hover{background:var(--cal);border-color:var(--cal);color:var(--concreto)}
-
-/* azulejos: inspired by Athos Bulcão's Brasília tile panels */
-.painel{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:var(--junta);border:3px solid var(--junta);align-self:stretch;max-height:440px;aspect-ratio:4/5;justify-self:end;width:100%}
-.painel svg{width:100%;height:100%;display:block}
-.painel .t{animation:assentar .7s cubic-bezier(.2,.7,.2,1) both}
-@keyframes assentar{from{opacity:0;transform:rotate(-90deg) scale(.85)}to{opacity:1}}
-.painel-legenda{font-size:.85rem;color:var(--po);margin-top:10px;text-align:right}
-
-/* featured */
-.destaque-shot{border:1px solid var(--junta);border-radius:6px;overflow:hidden;background:#111}
-article + article{margin-top:clamp(96px,12vw,152px)}
-.links .muted{font-weight:400}
-.destaque-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,72px);margin-top:clamp(32px,5vw,56px)}
-.destaque-titulo{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:16px}
-.destaque-titulo h3{font-size:clamp(2rem,4vw,3rem);font-weight:850;font-variation-settings:"wdth" 125}
-.lead{font-size:1.2rem;line-height:1.5}
-.funcoes{list-style:none;margin-top:28px;border-top:1px solid var(--junta)}
-.funcoes li{padding:14px 0;border-bottom:1px solid var(--junta);display:grid;grid-template-columns:11rem 1fr;gap:16px}
-.funcoes b{font-weight:650}
-.funcoes span{color:var(--po)}
-.lado{display:flex;flex-direction:column;gap:28px}
-.lado figure{border:1px solid var(--junta);border-radius:6px;overflow:hidden}
-.lado figcaption{font-size:.9rem;color:var(--po);padding:10px 14px;background:var(--laje)}
-.stack{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
-.stack li{font-size:.88rem;padding:4px 10px;background:var(--laje);border-radius:3px;color:var(--cal)}
-.links{display:flex;flex-wrap:wrap;gap:10px 24px;font-weight:600}
-h4{font-size:.95rem;font-weight:650;color:var(--po);margin-bottom:12px}
-
-/* Rivau: faixa própria com as cores da marca */
-.rivau{--void:#08080d;--volt:#c6ff33;--plasma:#ff2f6d;--ice:#5ce1ff;--line:#26263a;--muted:#9894b8;
-  position:relative;margin:0 0 clamp(96px,12vw,152px);padding:clamp(48px,7vw,88px) 0;background:
-  radial-gradient(60% 55% at 12% 0%,rgb(198 255 51 / .10),transparent 70%),
-  radial-gradient(55% 50% at 100% 100%,rgb(255 47 109 / .12),transparent 70%),var(--void);
-  border-block:1px solid var(--line);color:#f4f2ff}
-.rivau .destaque-shot{border-color:var(--line);box-shadow:0 30px 80px -30px rgb(198 255 51 / .25),0 0 0 1px rgb(198 255 51 / .12)}
-.rivau .muted,.rivau .funcoes span{color:var(--muted)}
-.rivau .funcoes,.rivau .funcoes li{border-color:var(--line)}
-.rivau .funcoes b{color:#f4f2ff}
-.rivau .stack li{background:#181824}
-.rivau .lado figure{border-color:var(--line)}
-.rivau .lado figcaption{background:#101018;color:var(--muted)}
-.rivau a{text-decoration-color:var(--volt)}
-.rivau a:hover{color:var(--volt)}
-.rivau :focus-visible{outline-color:var(--volt)}
-.rivau h4{color:var(--muted)}
-.rivau-selo{display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;padding:6px 12px;border-radius:999px;background:rgb(198 255 51 / .1);color:var(--volt);font-size:.9rem;font-weight:650}
-.rivau-selo::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 12px var(--volt)}
-.rivau .destaque-titulo h3{font-size:clamp(2.6rem,6vw,4.4rem);background:linear-gradient(90deg,var(--volt),#f4f2ff 55%,var(--plasma));-webkit-background-clip:text;background-clip:text;color:transparent}
-.rivau-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.rivau-cta .btn{border-color:var(--line);color:#f4f2ff}
-.rivau-cta .btn:hover{border-color:#f4f2ff}
-.rivau-cta .btn.primary{background:var(--volt);border-color:var(--volt);color:var(--void)}
-.rivau-cta .btn.primary:hover{background:#f4f2ff;border-color:#f4f2ff;color:var(--void)}
-.rivau-numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:clamp(32px,5vw,48px);background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.rivau-numeros div{background:#101018;padding:18px 20px}
-.rivau-numeros b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);font-weight:850;font-variation-settings:"wdth" 125;color:var(--volt)}
-.rivau-numeros span{color:var(--muted);font-size:.92rem}
-@media (max-width:640px){.rivau-numeros{grid-template-columns:1fr}}
-
-/* other projects: ruled list */
-.outros{padding-top:clamp(72px,9vw,112px)}
-.outros h2{font-size:clamp(1.5rem,2.6vw,1.9rem)}
-.lista{list-style:none;border-top:2px solid var(--cal)}
-.proj{display:grid;grid-template-columns:minmax(0,19rem) minmax(0,1fr) auto;gap:12px clamp(20px,4vw,48px);padding:28px 0;border-bottom:1px solid var(--junta);align-items:start}
-.proj .thumb{display:block;border:1px solid var(--junta);border-radius:3px;overflow:hidden;aspect-ratio:16/10;background:#1e1e1b}
-.proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .4s ease}
-.proj .thumb:hover img{transform:scale(1.03)}
-@media (prefers-reduced-motion:reduce){.proj .thumb img{transition:none}}
-.proj h3 + .estado{margin-bottom:6px}
-.proj h3{margin-bottom:6px}
-.proj h3{font-variation-settings:"wdth" 112}
-.proj .estado{display:inline-block;margin-top:8px;font-size:.82rem;color:var(--ipe);font-weight:600}
-.proj p{color:var(--po)}
-.proj .stack{margin-top:14px}
-.proj .links{flex-direction:column;gap:6px;justify-self:end;text-align:right}
-
-/* experience */
-.linha{list-style:none;border-left:2px solid var(--junta);margin-left:6px}
-.linha li{position:relative;display:grid;grid-template-columns:13rem minmax(0,1fr);gap:8px 40px;padding:0 0 44px 32px}
-.linha li::before{content:"";position:absolute;left:-8px;top:.45em;width:14px;height:14px;background:var(--ipe);border:3px solid var(--concreto)}
-.linha li:last-child{padding-bottom:0}
-.linha time{color:var(--po);font-variant-numeric:tabular-nums}
-.linha .empresa{color:var(--ipe);font-weight:600;margin-top:2px}
-.linha p{margin-top:10px;color:var(--po)}
-
-/* bottom trio */
-.trio{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(48px,7vw,96px)}
-.bloco + .bloco{margin-top:clamp(56px,7vw,80px)}
-.trio h2{font-size:clamp(1.6rem,3vw,2.2rem)}
-.formacao h3{font-size:1.2rem}
-.formacao p{margin-top:6px;color:var(--po)}
-.tec dl{display:grid;grid-template-columns:9.5rem 1fr;border-top:1px solid var(--junta)}
-.tec dt,.tec dd{padding:14px 0;border-bottom:1px solid var(--junta)}
-.tec dt{color:var(--po)}
-.idiomas{list-style:none}
-.idiomas li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--junta)}
-.idiomas li:first-child{border-top:1px solid var(--junta)}
-.idiomas span{color:var(--po)}
-
-footer{margin-top:clamp(96px,12vw,160px);border-top:1px solid var(--junta)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 32px;padding-top:28px;padding-bottom:40px;color:var(--po);font-size:.95rem}
-footer ul{display:flex;gap:24px;list-style:none}
-
-@media (max-width:900px){
-  .hero{grid-template-columns:1fr;align-items:start}
-  .painel{max-height:none;aspect-ratio:auto;grid-template-columns:repeat(8,1fr);justify-self:stretch}
-  .painel-legenda{text-align:left}
-  .painel .y{display:none}
-  .destaque-grid,.trio{grid-template-columns:1fr}
-  .proj{grid-template-columns:minmax(0,1fr)}
-  .proj .links{justify-self:start;text-align:left;flex-direction:row;gap:16px}
-}
-@media (max-width:640px){
-  .top nav{display:none}
-  .funcoes li{grid-template-columns:1fr;gap:2px}
-  .linha li{grid-template-columns:1fr;padding-left:24px}
-  .tec dl{grid-template-columns:1fr}
-  .tec dt{border-bottom:0;padding-bottom:0}
-  .tec dd{padding-top:4px}
-  .painel{grid-template-columns:repeat(6,1fr)}
-  .painel .x{display:none}
-  .btn{flex:1 1 auto;justify-content:center}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .painel .t{animation:none}
-  .btn{transition:none}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script src="painel.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<a class="pular" href="#projetos">Ir para os projetos</a>
 
-<header class="wrap top">
-  <a class="mark" href="#topo" aria-label="Gustavo Gomes Dantas, início">GD</a>
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Gustavo Gomes Dantas, início">Gustavo Dantas</a>
   <nav aria-label="Seções">
-    <ul>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#experiencia">Experiência</a></li>
-      <li><a href="#formacao">Formação</a></li>
-      <li><a href="#tecnologias">Tecnologias</a></li>
-    </ul>
+    <a href="#projetos">Projetos</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#contato">Contato</a>
   </nav>
 </header>
 
-<main id="conteudo">
-  <div class="wrap hero" id="topo">
-    <div>
-      <h1><span>Gustavo</span> <span>Gomes</span> <span>Dantas</span></h1>
-      <p class="role">Desenvolvedor júnior · Suporte de TI</p>
-      <p class="intro">Estudante de Engenharia de Software na Uniceplac, em Brasília. Já trabalhei com suporte, testes de hardware e organização de sistemas internos. Hoje construo aplicações web com TypeScript, React e Next.js, além de ferramentas de terminal em Python. Meu projeto principal é o Rivau, uma plataforma competitiva para jogar com os amigos. Procuro minha primeira vaga efetiva em TI.</p>
-      <div class="actions">
-        <a class="btn primary" href="#rivau">Conhecer o Rivau</a>
-        <a class="btn" href="#projetos">Ver projetos</a>
-        <a class="btn" href="https://www.linkedin.com/in/gustavogomesdantas" rel="me">LinkedIn</a>
-        <a class="btn" href="https://github.com/dantasvvs" rel="me">GitHub</a>
-      </div>
+<main>
+
+<section class="abertura" id="inicio">
+  <div class="apresenta">
+    <h1><span>Gustavo</span> <span>Gomes</span> <span>Dantas</span></h1>
+    <p class="papel">Desenvolvedor júnior e suporte de TI</p>
+    <p class="resumo">Estudo Engenharia de Software em Brasília e construo jogos, aplicações web e ferramentas de terminal. Procuro minha primeira vaga efetiva em TI.</p>
+    <p class="acoes"><a class="botao" href="#projetos">Ver projetos</a><a class="botao vazado" href="https://www.linkedin.com/in/gustavogomesdantas">LinkedIn</a><a class="botao vazado" href="https://github.com/dantasvvs">GitHub</a></p>
+  </div>
+  <div class="parede">
+    <div class="painel" id="painel" aria-hidden="true"></div>
+    <img class="retrato" src="img/gustavo.jpg" width="400" height="400" alt="Gustavo Gomes Dantas, de óculos e camiseta preta">
+    <button class="remontar" id="remontar" type="button" hidden>Remontar o painel</button>
+  </div>
+</section>
+
+<section class="parallax" id="projetos" aria-labelledby="t-parallax">
+  <div class="palco">
+    <img id="cena" src="img/parallax-agua.webp" width="1600" height="1000" alt="Personagem do Parallax no centro de um redemoinho de água">
+    <div class="titulo">
+      <h2 id="t-parallax">Parallax</h2>
+      <p>Um RPG de ação multiplayer em 3D que abre direto no navegador. Você nasce uma única vez, com uma magia sorteada para sempre.</p>
     </div>
-    <div aria-hidden="true">
-      <div class="painel" id="painel"><svg class="t" viewBox="0 0 100 100" style="animation-delay:0ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:45ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:90ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:135ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#e8ae2e"></path><rect y="50" width="50" height="50" fill="#e8ae2e"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:180ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:225ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:270ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:315ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#e8ae2e"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:360ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#e8ae2e"></path><circle cx="72" cy="72" r="14" fill="#e8ae2e"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:405ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:450ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t" viewBox="0 0 100 100" style="animation-delay:495ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:540ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:585ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#ede9df"></path><circle cx="72" cy="72" r="14" fill="#ede9df"></circle></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:630ms"><g transform="rotate(270 50 50)"><rect width="100" height="100" fill="#e8ae2e"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#2e2e29"></path><rect y="50" width="50" height="50" fill="#2e2e29"></rect></g></svg><svg class="t x" viewBox="0 0 100 100" style="animation-delay:675ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:720ms"><g transform="rotate(90 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#3f6fc6"></path><circle cx="72" cy="72" r="14" fill="#3f6fc6"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:765ms"><g transform="rotate(180 50 50)"><rect width="100" height="100" fill="#2e2e29"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#ede9df"></path><rect y="50" width="50" height="50" fill="#ede9df"></rect></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:810ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#3f6fc6"></rect><path d="M0 0H100A100 100 0 0 1 0 100Z" fill="#2e2e29"></path><circle cx="72" cy="72" r="14" fill="#2e2e29"></circle></g></svg><svg class="t x y" viewBox="0 0 100 100" style="animation-delay:855ms"><g transform="rotate(0 50 50)"><rect width="100" height="100" fill="#ede9df"></rect><path d="M0 50A50 50 0 0 1 100 50Z" fill="#3f6fc6"></path><rect y="50" width="50" height="50" fill="#3f6fc6"></rect></g></svg></div>
-      <p class="painel-legenda">Padrão inspirado nos azulejos de Athos Bulcão, em Brasília.</p>
+    <div class="magias" id="magias" role="group" aria-label="Escolha uma magia para ver em ação" hidden>
+      <button type="button" data-m="fogo" aria-pressed="false">Fogo</button>
+      <button type="button" data-m="agua" aria-pressed="true">Água</button>
+      <button type="button" data-m="vento" aria-pressed="false">Vento</button>
+      <button type="button" data-m="antimagia" aria-pressed="false">Anti-Magia</button>
     </div>
   </div>
-
-  <section id="projetos" aria-labelledby="projetos-titulo">
-    <div class="wrap">
-      <h2 id="projetos-titulo">Projetos</h2>
+  <div class="miolo jogo">
+    <div class="sobre">
+      <p class="grande" id="fala" aria-live="polite">Fossa Abissal: um redemoinho que arrasta os inimigos para o centro.</p>
+      <p class="acoes"><a class="botao" href="https://parallax-lkhz.onrender.com">Jogar o Parallax</a><a class="botao vazado" href="https://github.com/dantasvvs/parallax-jogo">Página no GitHub</a></p>
+      <p class="nota">Grátis, com conta própria. O servidor dorme quando ninguém joga, então a primeira abertura pode levar cerca de um minuto. Feito para teclado e mouse.</p>
     </div>
-    <article class="rivau" id="rivau" aria-labelledby="rivau-titulo">
-      <div class="wrap">
-        <p class="rivau-selo">Projeto principal · no ar</p>
-        <div class="destaque-shot">
-          <img src="img/rivau-home.webp" width="1440" height="900" alt="Página inicial do Rivau: duas esferas 3D, uma verde e uma vermelha, ligadas por um raio de energia, acima do título “Seus amigos agora são seus rivais.”">
-        </div>
-        <div class="rivau-numeros">
-          <div><b>9 jogos</b><span>no catálogo, de CS2 a Minecraft</span></div>
-          <div><b>7 faixas</b><span>de rating, de Ferro a Lendário</span></div>
-          <div><b>65 testes</b><span>automatizados nas regras do jogo</span></div>
-        </div>
-        <div class="destaque-grid">
-          <div>
-            <div class="destaque-titulo">
-              <h3 id="rivau-titulo">Rivau</h3>
-              <span class="muted">Plataforma competitiva para jogar com os amigos</span>
-            </div>
-            <p class="lead">Um lugar para criar a liga da turma, desafiar amigos para partidas x1 e deixar o placar e o ranking decidirem quem é melhor em cada jogo. Projetei e construí sozinho, do banco de dados à cena 3D do lobby. Está em acesso antecipado.</p>
-            <div class="rivau-cta">
-              <a class="btn primary" href="https://rivau.vercel.app">Abrir o Rivau</a>
-              <a class="btn" href="https://rivau.vercel.app/baixar">Baixar para Windows</a>
-              <a class="btn" href="https://rivau.vercel.app/ranking">Ver o ranking</a>
-            </div>
-            <ul class="funcoes">
-              <li><b>Comunidades</b><span>Grupos com convite e competições internas.</span></li>
-              <li><b>Rivau IA</b><span>Organizador próprio que escolhe o formato, monta as chaves e explica cada decisão.</span></li>
-              <li><b>Desafios x1</b><span>Placar confirmado pelos dois jogadores antes de valer.</span></li>
-              <li><b>Ranking</b><span>Rating por jogo, no estilo Elo, com temporadas mensais e recompensas.</span></li>
-              <li><b>Missões e loja</b><span>Fichas ganhas jogando, trocadas por emblemas, molduras e banners.</span></li>
-              <li><b>Lobby 3D</b><span>Núcleo do jogador em Three.js que muda de cor com a próxima jogada e a faixa de rating.</span></li>
-              <li><b>Jogos com um toque</b><span>O jogador escolhe seus jogos pelas capas e tudo salva sozinho, sem formulário.</span></li>
-              <li><b>Notificações</b><span>Avisos em tempo real de desafios, partidas e temporadas, no site e no Windows.</span></li>
-              <li><b>App para Windows</b><span>Feito com Tauri 2 e Rust: avisos no canto da tela mesmo minimizado, atualização automática assinada e atalhos na bandeja. <a href="https://rivau.vercel.app/baixar">Baixar a versão 0.4.0</a>.</span></li>
-            </ul>
-          </div>
-          <div class="lado">
-            <figure>
-              <img src="img/rivau-cadastro.webp" width="1440" height="900" loading="lazy" alt="Tela de cadastro do Rivau: à esquerda, o lema “Compete. Evolui. Domina.” com as esferas 3D; à direita, o formulário com usuário, e-mail, senha e aceite dos termos.">
-              <figcaption>Cadastro com verificação de e-mail obrigatória.</figcaption>
-            </figure>
-            <div>
-              <h4>Construído com</h4>
-              <ul class="stack">
-                <li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>Supabase: Auth, Postgres com RLS, Realtime, pg_cron</li><li>Three.js</li><li>GSAP</li><li>Lenis</li><li>Vitest</li><li>Vercel</li><li>Tauri 2 / Rust</li>
-              </ul>
-            </div>
-            <div class="links">
-              <a href="https://github.com/dantasvvs/rivau">Rivau no GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </article>
-    <div class="wrap">
+    <dl class="fatos">
+      <div><dt>Combate em tempo real</dt><dd>24 feitiços em quatro magias que reagem entre si, com mira, esquiva e conjuração.</dd></div>
+      <div><dt>Mundo e história</dt><dd>Cidade, campos, cripta com chefe e arena de duelos, com 33 missões.</dd></div>
+      <div><dt>Servidor que decide</dt><dd>Dano, movimento e recompensas são calculados no servidor. O navegador só prevê, para a resposta ser imediata.</dd></div>
+      <div><dt>Cenário feito em código</dt><dd>Personagens, mapas, efeitos e sons são gerados pelo programa, com detalhe que se ajusta à máquina.</dd></div>
+      <div><dt>Conferido por testes</dt><dd>105 testes automatizados, inclusive partidas com vários jogadores.</dd></div>
+      <div><dt>Construído com</dt><dd>TypeScript, Three.js, React, Node.js, WebSocket, PostgreSQL, Vite e Vitest.</dd></div>
+    </dl>
+  </div>
+  <div class="duas">
+    <figure><img src="img/parallax-cidade.webp" width="1600" height="900" loading="lazy" alt="Praça da cidade de Meridiano, com uma esfera armilar dourada entre casas de telhado vermelho"><figcaption>Meridiano, a cidade onde todos se encontram.</figcaption></figure>
+    <figure><img src="img/parallax-chefe.webp" width="1400" height="875" loading="lazy" alt="Ocluso, chefe de manto azul e mãos flutuantes, diante do portão da cripta"><figcaption>Ocluso, o vigia da cripta.</figcaption></figure>
+  </div>
+</section>
 
-      <article aria-labelledby="tecnario-titulo">
-        <div class="destaque-shot">
-          <img src="img/tecnario-home.webp" width="1440" height="900" alt="Página inicial do Tecnário: título “Seus equipamentos, compras e garantias em um único lugar” ao lado do mascote 3D Lumi, um robô branco com rosto em tela.">
-        </div>
-        <div class="destaque-grid">
-          <div>
-            <div class="destaque-titulo">
-              <h3 id="tecnario-titulo">Tecnário</h3>
-              <span class="muted">Plataforma de gestão tecnológica pessoal</span>
-            </div>
-            <p class="lead">Um lugar para registrar equipamentos e seus componentes, acompanhar o que foi comprado e não perder prazos de garantia. Um assistente de IA responde dúvidas usando os dados da própria conta.</p>
-            <ul class="funcoes">
-              <li><b>Equipamentos</b><span>Cadastro de equipamentos e dos componentes de cada um.</span></li>
-              <li><b>Compras</b><span>Análise das compras registradas.</span></li>
-              <li><b>Diagnóstico</b><span>Diagnósticos guiados para problemas comuns.</span></li>
-              <li><b>Documentos</b><span>Garantias e documentos com alertas antes do vencimento.</span></li>
-              <li><b>Assistente</b><span>IA que responde com base nos dados da conta.</span></li>
-              <li><b>Lumi</b><span>Mascote 3D com uma apresentação interativa da plataforma.</span></li>
-            </ul>
-          </div>
-          <div class="lado">
-            <figure>
-              <img src="img/tecnario-conheca.webp" width="1440" height="900" loading="lazy" alt="Página Conheça do Tecnário: o Lumi em 3D à esquerda e, à direita, o passo a passo de uso da plataforma.">
-              <figcaption>A página Conheça, com o Lumi em 3D.</figcaption>
-            </figure>
-            <div>
-              <h4>Construído com</h4>
-              <ul class="stack">
-                <li>Next.js 16 (App Router)</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS v4</li><li>Supabase: Auth, Postgres com RLS, Storage</li><li>Three.js / React Three Fiber</li><li>GSAP</li><li>Vitest</li><li>Playwright</li><li>Vercel</li>
-              </ul>
-            </div>
-            <div class="links">
-              <a href="https://tecnario.vercel.app">Abrir o Tecnário</a>
-              <a href="https://tecnario.vercel.app/conheca">Ver a apresentação 3D</a>
-              <a href="https://github.com/dantasvvs/tecnario">Rivau no GitHub</a>
-            </div>
-          </div>
-        </div>
+<section class="rivau" aria-labelledby="t-rivau">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2 id="t-rivau">Rivau</h2>
+      <p class="grande">Uma plataforma competitiva para jogar com os amigos. A turma cria a sua liga, se desafia no x1, e o ranking decide quem é melhor em cada jogo.</p>
+    </div>
+  </div>
+  <img class="vitrine" src="img/rivau-home.webp" width="1440" height="900" loading="lazy" alt="Página inicial do Rivau: duas esferas 3D ligadas por um raio de energia">
+  <div class="miolo dupla">
+    <div>
+      <p>Projetei e construí sozinho, do banco de dados à cena 3D do lobby. Está no ar em acesso antecipado, com 9 jogos no catálogo e 65 testes automatizados nas regras.</p>
+      <p class="acoes"><a class="botao" href="https://rivau.vercel.app">Abrir o Rivau</a><a class="botao vazado" href="https://rivau.vercel.app/baixar">Baixar para Windows</a></p>
+      <p class="links"><a href="https://rivau.vercel.app/ranking">Ver o ranking</a><a href="https://github.com/dantasvvs/rivau">Página no GitHub</a></p>
+    </div>
+    <dl class="fatos">
+      <div><dt>Desafios x1 e em time</dt><dd>O placar só vale depois da confirmação dos dois lados.</dd></div>
+      <div><dt>Ranking por jogo</dt><dd>Pontuação no estilo Elo, sete faixas e temporadas mensais.</dd></div>
+      <div><dt>Rivau IA</dt><dd>Escolhe o formato, monta as chaves e explica cada decisão.</dd></div>
+      <div><dt>App para Windows</dt><dd>Avisos de desafio, placar por cima do jogo e atualização automática assinada.</dd></div>
+      <div><dt>Construído com</dt><dd>Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase, Three.js, GSAP, Vitest, Tauri 2 e Rust.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="tecnario" aria-labelledby="t-tecnario">
+  <div class="miolo lado">
+    <div>
+      <h2 id="t-tecnario">Tecnário</h2>
+      <p class="grande">Equipamentos, compras, diagnósticos e garantias em um só lugar.</p>
+      <p>O sistema avisa antes de uma garantia vencer, guia o diagnóstico de problemas comuns e tem um assistente de IA que responde com os dados da própria conta. Quem apresenta tudo é o Lumi, um mascote em 3D.</p>
+      <p class="pilha">Next.js 16, React 19, TypeScript, Tailwind CSS, Supabase com RLS, React Three Fiber, GSAP, Vitest e Playwright.</p>
+      <p class="acoes"><a class="botao" href="https://tecnario.vercel.app">Abrir o Tecnário</a><a class="botao vazado" href="https://tecnario.vercel.app/conheca">Conhecer o Lumi</a></p>
+      <p class="links"><a href="https://github.com/dantasvvs/tecnario">Código no GitHub</a></p>
+    </div>
+    <img src="img/tecnario-conheca.webp" width="1440" height="900" loading="lazy" alt="Lumi, robô branco em 3D, na página de apresentação do Tecnário">
+  </div>
+</section>
+
+<section class="outros" aria-labelledby="t-outros">
+  <div class="miolo">
+    <h2 id="t-outros">Mais projetos</h2>
+    <div class="mosaico">
+      <article>
+        <img src="img/colai.webp" width="1440" height="900" loading="lazy" alt="Página inicial do Cola Aí">
+        <h3>Cola Aí</h3>
+        <p>Álbum de figurinhas privado da turma, com login pelo Google. Em desenvolvimento.</p>
+        <p class="pilha">React, TypeScript, Vite e Firebase</p>
+        <p class="links"><a href="https://cola-ai-da03c.web.app/">Abrir o site</a><a href="https://github.com/dantasvvs/colai">Código do Cola Aí</a></p>
       </article>
-
-      <section class="outros" aria-labelledby="outros-titulo">
-        <h2 id="outros-titulo">Outros projetos</h2>
-        <ul class="lista">
-          <li class="proj">
-            <a class="thumb" href="https://cola-ai-da03c.web.app/" tabindex="-1" aria-hidden="true"><img src="img/colai.webp" width="960" height="600" loading="lazy" alt=""></a>
-            <div>
-              <h3>colai</h3><span class="estado">Em desenvolvimento</span>
-              <p>Álbum de figurinhas online da turma, com login pelo Google.</p>
-              <ul class="stack"><li>React</li><li>Vite</li><li>TypeScript</li><li>Firebase Auth</li><li>Firestore</li></ul>
-            </div>
-            <div class="links"><a href="https://cola-ai-da03c.web.app/">Ver online</a><a href="https://github.com/dantasvvs/colai">Código</a></div>
-          </li>
-          <li class="proj">
-            <a class="thumb" href="https://github.com/dantasvvs/gerenciador-de-tarefas" tabindex="-1" aria-hidden="true"><img src="img/gerenciador.webp" width="960" height="600" loading="lazy" alt=""></a>
-            <div>
-              <h3>gerenciador-de-tarefas</h3>
-              <p>Gerenciador de tarefas com cadastro e login: API em Node.js com Prisma e autenticação JWT, e frontend em React.</p>
-              <ul class="stack"><li>Node.js</li><li>Prisma</li><li>JWT</li><li>React</li></ul>
-            </div>
-            <div class="links"><a href="https://github.com/dantasvvs/gerenciador-de-tarefas">Código</a></div>
-          </li>
-          <li class="proj">
-            <a class="thumb" href="https://github.com/dantasvvs/RadarPop" tabindex="-1" aria-hidden="true"><img src="img/radarpop.webp" width="960" height="600" loading="lazy" alt=""></a>
-            <div>
-              <h3>RadarPop</h3>
-              <p>Recomendações de filmes, animes, séries e jogos, com notas e comentários dos usuários.</p>
-              <ul class="stack"><li>Node.js</li><li>Express</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-            </div>
-            <div class="links"><a href="https://github.com/dantasvvs/RadarPop">Código</a></div>
-          </li>
-          <li class="proj">
-            <a class="thumb" href="https://github.com/dantasvvs/orbit-sage" tabindex="-1" aria-hidden="true"><img src="img/orbit-sage.webp" width="960" height="600" loading="lazy" alt=""></a>
-            <div>
-              <h3>orbit-sage</h3>
-              <p>Planejador de observação do céu no terminal: cruza a previsão do tempo da Open-Meteo com a fase da lua e gera relatórios das melhores noites.</p>
-              <ul class="stack"><li>Python</li><li>API</li><li>CLI</li></ul>
-            </div>
-            <div class="links"><a href="https://github.com/dantasvvs/orbit-sage">Código</a></div>
-          </li>
-          <li class="proj">
-            <a class="thumb" href="https://github.com/dantasvvs/expense-analyst" tabindex="-1" aria-hidden="true"><img src="img/expense-analyst.webp" width="960" height="600" loading="lazy" alt=""></a>
-            <div>
-              <h3>expense-analyst</h3>
-              <p>Controle de limite de gastos no terminal.</p>
-              <ul class="stack"><li>Python</li><li>SQLite</li><li>CLI</li></ul>
-            </div>
-            <div class="links"><a href="https://github.com/dantasvvs/expense-analyst">Código</a></div>
-          </li>
-        </ul>
-      </section>
+      <article>
+        <img src="img/gerenciador.webp" width="1440" height="900" loading="lazy" alt="Painel do gerenciador de tarefas com tarefas de exemplo">
+        <h3>Gerenciador de tarefas</h3>
+        <p>Cadastro, login por JWT e uma lista de tarefas para cada pessoa.</p>
+        <p class="pilha">Node.js, Express, Prisma, SQLite e React</p>
+        <p class="links"><a href="https://github.com/dantasvvs/gerenciador-de-tarefas">Código do gerenciador</a></p>
+      </article>
+      <article>
+        <img src="img/radarpop.webp" width="1440" height="900" loading="lazy" alt="Página inicial do RadarPop">
+        <h3>RadarPop</h3>
+        <p>Recomendações de filmes, animes, séries e jogos, com notas e comentários.</p>
+        <p class="pilha">Node.js, Express e JavaScript</p>
+        <p class="links"><a href="https://github.com/dantasvvs/RadarPop">Código do RadarPop</a></p>
+      </article>
+      <article>
+        <img src="img/orbit-sage.webp" width="1440" height="900" loading="lazy" alt="orbit-sage no terminal, com a previsão para Brasília">
+        <h3>orbit-sage</h3>
+        <p>Cruza a previsão do tempo com a fase da lua e indica as melhores noites para observar o céu.</p>
+        <p class="pilha">Python e API Open-Meteo</p>
+        <p class="links"><a href="https://github.com/dantasvvs/orbit-sage">Código do orbit-sage</a></p>
+      </article>
+      <article>
+        <img src="img/expense-analyst.webp" width="1440" height="900" loading="lazy" alt="Resumo mensal do expense-analyst no terminal">
+        <h3>expense-analyst</h3>
+        <p>Controle de gastos que aponta despesas fora do padrão e sugere onde economizar.</p>
+        <p class="pilha">Python e SQLite</p>
+        <p class="links"><a href="https://github.com/dantasvvs/expense-analyst">Código do expense-analyst</a></p>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="experiencia" aria-labelledby="exp-titulo">
-    <div class="wrap">
-      <h2 id="exp-titulo">Experiência</h2>
-      <ol class="linha">
-        <li>
-          <time datetime="2023-11">nov. 2023 – set. 2025</time>
-          <div>
-            <h3>Assistente administrativo</h3>
-            <div class="empresa">Callvox</div>
-            <p>Rotinas administrativas, atendimento ao cliente, controles em Excel e apoio à equipe de TI em demandas de hardware.</p>
-          </div>
-        </li>
-        <li>
-          <time datetime="2023-05">mai. 2023 – nov. 2023</time>
-          <div>
-            <h3>Estagiário de TI</h3>
-            <div class="empresa">Babilônia Mix</div>
-            <p>Testes de hardware, organização de informações nos sistemas internos e planilhas de controle para as equipes.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
+<div class="faixa" data-faixa aria-hidden="true"></div>
 
-  <section aria-label="Formação, tecnologias e idiomas">
-    <div class="wrap trio">
-      <div>
-        <div class="bloco formacao" id="formacao">
-          <h2>Formação</h2>
-          <h3>Bacharelado em Engenharia de Software</h3>
-          <p>Uniceplac, 2024 – 2028</p>
-        </div>
-        <div class="bloco" id="idiomas">
-          <h2>Idiomas</h2>
-          <ul class="idiomas">
-            <li>Espanhol <span>intermediário</span></li>
-            <li>Inglês <span>básico</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="bloco tec" id="tecnologias">
-        <h2>Tecnologias</h2>
-        <dl>
-          <dt>Linguagens</dt><dd>TypeScript, JavaScript, Python, SQL, HTML, CSS</dd>
-          <dt>Frontend</dt><dd>React, Next.js, Tailwind CSS, Three.js</dd>
-          <dt>Backend</dt><dd>Node.js, Express, Prisma</dd>
-          <dt>Dados e serviços</dt><dd>Supabase / PostgreSQL, Firebase, SQLite</dd>
-          <dt>Ferramentas</dt><dd>Git</dd>
-          <dt>Hardware</dt><dd>Montagem e manutenção de computadores</dd>
-        </dl>
-      </div>
+<section class="experiencia" id="experiencia" aria-labelledby="t-exp">
+  <div class="miolo">
+    <h2 id="t-exp">Experiência com pessoas, planilhas e hardware</h2>
+    <ol class="cargos">
+      <li>
+        <p class="quando">nov. 2023 a set. 2025</p>
+        <div><h3>Assistente administrativo</h3><p class="onde">Callvox</p><p>Rotinas administrativas, atendimento ao cliente, controles em Excel e apoio à equipe de TI em demandas de hardware.</p></div>
+      </li>
+      <li>
+        <p class="quando">mai. 2023 a nov. 2023</p>
+        <div><h3>Estagiário de TI</h3><p class="onde">Babilônia Mix</p><p>Testes de hardware, organização de informações nos sistemas internos e planilhas de controle para as equipes.</p></div>
+      </li>
+    </ol>
+    <p class="extra">Também monto e faço manutenção de computadores.</p>
+  </div>
+</section>
+
+<section class="formacao" aria-labelledby="t-form">
+  <div class="miolo dupla">
+    <div>
+      <h2 id="t-form">Formação</h2>
+      <p class="grande">Bacharelado em Engenharia de Software</p>
+      <p>Uniceplac, 2024 a 2028</p>
     </div>
-  </section>
+    <div>
+      <h3>Idiomas</h3>
+      <dl class="idiomas"><div><dt>Português</dt><dd>nativo</dd></div><div><dt>Espanhol</dt><dd>intermediário</dd></div><div><dt>Inglês</dt><dd>básico</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="tecnologias" id="tecnologias" aria-labelledby="t-tec">
+  <div class="miolo">
+    <h2 id="t-tec">O que uso, e onde usei</h2>
+    <p class="lista-tec" id="lista-tec">TypeScript, JavaScript, Python, SQL, HTML, CSS, React, Next.js, Tailwind CSS, Three.js, Node.js, Express, Prisma, PostgreSQL, Supabase, Firebase, SQLite, Rust, Vitest, Playwright e Git.</p>
+    <div class="onde-usei" id="onde-usei" hidden>
+      <div class="chips" id="chips" role="group" aria-label="Escolha uma tecnologia"></div>
+      <div class="resposta" aria-live="polite"><p id="frase"></p><ul id="usos"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato" aria-labelledby="t-contato">
+  <div class="miolo">
+    <h2 id="t-contato">Tem uma vaga? Vamos conversar.</h2>
+    <p class="grande">Suporte de TI ou desenvolvimento júnior, em Brasília.</p>
+    <p class="acoes"><a class="botao" href="https://www.linkedin.com/in/gustavogomesdantas">Chamar no LinkedIn</a><a class="botao vazado" href="https://github.com/dantasvvs">Ver meu GitHub</a></p>
+  </div>
+</section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>Gustavo Gomes Dantas, Brasília, DF</span>
-    <ul>
-      <li><a href="https://www.linkedin.com/in/gustavogomesdantas" rel="me">LinkedIn</a></li>
-      <li><a href="https://github.com/dantasvvs" rel="me">GitHub</a></li>
-    </ul>
-  </div>
-</footer>
-
+<div class="faixa rodape-faixa" data-faixa aria-hidden="true"></div>
+<footer class="rodape"><p>Gustavo Gomes Dantas, Brasília. O painel é uma homenagem aos azulejos de Athos Bulcão.</p></footer>
 </body>
 </html>

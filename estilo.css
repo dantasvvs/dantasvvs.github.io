@@ -121,6 +121,7 @@ h1 span { display: block; }
 .contato { background: var(--ipe); padding-block: clamp(5rem, 10vw, 9rem); --b: var(--tinta); --foco: var(--tinta); }
 .contato h2 { max-width: 13ch; }
 .contato .grande { margin: 1.4rem 0 2rem; }
+.contato .acoes { margin-top: clamp(1.8rem, 3vw, 2.8rem); }
 .rodape { background: var(--tinta); color: #c3cdea; padding: 1.8rem var(--margem); }
 
 @media (max-width: 1000px) {

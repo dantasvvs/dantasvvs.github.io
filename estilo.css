@@ -106,21 +106,19 @@ h1 span { display: block; }
 
 /* experiencia, formacao, tecnologias */
 .experiencia { padding-block: clamp(5rem, 9vw, 8rem); }
-.experiencia h2, .tecnologias h2 { max-width: 15ch; font-size: clamp(2.1rem, 5vw, 4.3rem); }
-.cargos { list-style: none; margin-top: clamp(2.5rem, 5vw, 4.5rem); display: grid; gap: clamp(2.5rem, 4vw, 3.5rem); }
-.cargos li { display: grid; grid-template-columns: 5fr 7fr; gap: 0.6rem clamp(2.5rem, 6vw, 6rem); }
-.quando { font-size: clamp(1.15rem, 1.7vw, 1.5rem); font-weight: 600; color: var(--azul); }
-.cargos h3 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); }
-.onde { font-weight: 700; margin: 0.35rem 0 0.7rem; }
-.suporte { background: var(--azul); color: #fff; padding-block: clamp(5rem, 9vw, 8rem); --foco: var(--ipe); }
-.suporte h2 { font-size: clamp(2.1rem, 5vw, 4.3rem); }
-.casos { margin-top: clamp(2.5rem, 4vw, 4rem); display: grid; grid-template-columns: 7fr 5fr; }
-.casos article { --r: clamp(4rem, 9vw, 9rem); padding: clamp(1.6rem, 3vw, 2.8rem); padding-right: var(--r); min-height: clamp(13rem, 20vw, 18rem); display: flex; flex-direction: column; justify-content: flex-end; gap: 0.7rem; }
-.casos h3 { font-size: clamp(1.45rem, 2.5vw, 2.3rem); line-height: 1.08; }
-.casos article:nth-child(1) { background: var(--ipe); color: var(--tinta); border-radius: 0 var(--r) 0 0; }
-.casos article:nth-child(2) { background: var(--azul-fundo); border-radius: 0 0 var(--r) 0; }
-.casos article:nth-child(3) { background: #fff; color: var(--tinta); border-radius: 0 0 var(--r) 0; }
-.casos article:nth-child(4) { background: var(--ceu); color: var(--tinta); border-radius: 0 var(--r) 0 0; }
+.tecnologias h2 { max-width: 15ch; font-size: clamp(2.1rem, 5vw, 4.3rem); }
+.experiencia h2 { font-size: clamp(2.3rem, 5.4vw, 4.8rem); }
+.cargos { margin-top: clamp(2.5rem, 5vw, 4.5rem); display: grid; grid-template-columns: 7fr 5fr; }
+.cargos article { --r: clamp(4rem, 10vw, 10rem); min-height: clamp(17rem, 27vw, 25rem); padding: clamp(1.6rem, 3vw, 2.8rem); display: flex; flex-direction: column; justify-content: flex-end; }
+.cargos article:first-child { background: var(--azul); color: #fff; border-radius: 0 var(--r) 0 0; }
+.cargos article:last-child { background: var(--ipe); border-radius: 0 0 var(--r) 0; padding-right: calc(var(--r) * 0.6); }
+.cargos h3 { font-size: clamp(1.6rem, 3vw, 2.8rem); line-height: 1.05; }
+.onde { font-weight: 700; margin: 0.6rem 0 0.8rem; }
+.bancada { margin-top: clamp(3rem, 6vw, 5.5rem); display: grid; grid-template-columns: 5fr 7fr; gap: 1.8rem clamp(2.5rem, 6vw, 6rem); }
+.bancada h3 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); max-width: 12ch; }
+.bancada dl { display: grid; gap: 1.6rem; }
+.bancada dt { font-size: clamp(1.25rem, 1.9vw, 1.65rem); font-weight: 750; font-stretch: 112%; line-height: 1.25; }
+.bancada dd { color: var(--mudo); }
 .formacao { background: var(--ceu); padding-block: clamp(4rem, 7vw, 6rem); }
 .formacao h2 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: 1.4rem; }
 .formacao .grande { max-width: 22ch; }
@@ -157,12 +155,11 @@ h1 span { display: block; }
   .palco { min-height: 82svh; } .palco > img { object-position: 50% 50%; }
   .magias { grid-template-columns: 1fr 1fr; }
   .magias button, .magias button + button { padding: 0.8rem var(--margem) 0.9rem; }
-  .jogo, .cabeca, .dupla, .lado, .cargos li, .onde-usei { grid-template-columns: minmax(0, 1fr); }
+  .jogo, .cabeca, .dupla, .lado, .cargos, .bancada, .onde-usei { grid-template-columns: minmax(0, 1fr); }
   .sobre .grande { min-height: 0; }
   .duas { grid-template-columns: 1fr; } .duas img { height: auto; aspect-ratio: 16 / 10; } .duas figure + figure figcaption { padding-left: var(--margem); }
   .lado > img { width: 100%; order: -1; }
   .mosaico article, .mosaico article:nth-child(-n + 2) { grid-column: 1 / -1; }
-  .casos { grid-template-columns: minmax(0, 1fr); }
   .resposta { min-height: 19rem; }
 }
 @media (max-width: 520px) { .fatos { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; } }

@@ -104,14 +104,8 @@ h1 span { display: block; }
 /* faixa de azulejos */
 .faixa { --t: clamp(56px, 8.34vw, 160px); display: grid; grid-auto-flow: column; grid-auto-columns: var(--t); height: var(--t); overflow: hidden; background: var(--azul); }
 
-/* formacao, tecnologias */
+/* tecnologias */
 .tecnologias h2 { max-width: 15ch; font-size: clamp(2.1rem, 5vw, 4.3rem); }
-.formacao { background: var(--ceu); padding-block: clamp(4rem, 7vw, 6rem); }
-.formacao h2 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: 1.4rem; }
-.formacao .grande { max-width: 22ch; }
-.idiomas { margin-top: 1rem; display: grid; gap: 0.5rem; }
-.idiomas div { display: grid; grid-template-columns: 9rem 1fr; }
-.idiomas dt { font-weight: 700; }
 .tecnologias { padding-block: clamp(5rem, 9vw, 8rem); }
 .lista-tec { margin-top: 2rem; }
 .onde-usei { margin-top: clamp(2rem, 4vw, 3.5rem); display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }

@@ -104,17 +104,8 @@ h1 span { display: block; }
 /* faixa de azulejos */
 .faixa { --t: clamp(56px, 8.34vw, 160px); display: grid; grid-auto-flow: column; grid-auto-columns: var(--t); height: var(--t); overflow: hidden; background: var(--azul); }
 
-/* experiencia, formacao, tecnologias */
+/* formacao, tecnologias */
 .tecnologias h2 { max-width: 15ch; font-size: clamp(2.1rem, 5vw, 4.3rem); }
-.suporte { padding-block: clamp(5rem, 9vw, 8rem); }
-.suporte h2 { font-size: clamp(2.1rem, 5vw, 4.3rem); }
-.casos { margin-top: clamp(2.5rem, 4vw, 4rem); display: grid; grid-template-columns: 7fr 5fr; }
-.casos article { --r: clamp(4rem, 9vw, 9rem); min-height: clamp(12rem, 18vw, 16rem); padding: clamp(1.6rem, 3vw, 2.8rem); display: flex; flex-direction: column; justify-content: flex-end; gap: 0.6rem; }
-.casos h3 { font-size: clamp(1.5rem, 2.3vw, 2.1rem); line-height: 1.08; }
-.casos article:nth-child(1) { grid-row: span 2; background: var(--azul); color: #fff; border-radius: 0 calc(var(--r) * 1.6) 0 0; }
-.casos article:nth-child(1) h3 { font-size: clamp(1.8rem, 3.8vw, 3.5rem); max-width: 12ch; }
-.casos article:nth-child(2) { background: var(--ipe); border-radius: 0 0 var(--r) 0; }
-.casos article:nth-child(3) { background: var(--tinta); color: #fff; border-radius: 0 var(--r) 0 0; }
 .formacao { background: var(--ceu); padding-block: clamp(4rem, 7vw, 6rem); }
 .formacao h2 { font-size: clamp(2rem, 4vw, 3.4rem); margin-bottom: 1.4rem; }
 .formacao .grande { max-width: 22ch; }
@@ -151,7 +142,7 @@ h1 span { display: block; }
   .palco { min-height: 82svh; } .palco > img { object-position: 50% 50%; }
   .magias { grid-template-columns: 1fr 1fr; }
   .magias button, .magias button + button { padding: 0.8rem var(--margem) 0.9rem; }
-  .jogo, .cabeca, .dupla, .lado, .casos, .onde-usei { grid-template-columns: minmax(0, 1fr); }
+  .jogo, .cabeca, .dupla, .lado, .onde-usei { grid-template-columns: minmax(0, 1fr); }
   .sobre .grande { min-height: 0; }
   .duas { grid-template-columns: 1fr; } .duas img { height: auto; aspect-ratio: 16 / 10; } .duas figure + figure figcaption { padding-left: var(--margem); }
   .lado > img { width: 100%; order: -1; }
